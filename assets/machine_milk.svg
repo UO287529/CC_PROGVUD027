@@ -1,0 +1,6 @@
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="12" y="10" width="40" height="50" fill="#cfd8dc" rx="2"/>
+  <rect x="15" y="15" width="34" height="40" fill="#eceff1"/>
+  <text x="32" y="40" font-family="Arial" font-size="12" text-anchor="middle" fill="#546e7a">MILK</text>
+  <rect x="28" y="5" width="8" height="5" fill="#b0bec5"/>
+</svg>
